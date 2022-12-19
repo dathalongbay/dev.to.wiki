@@ -2,3 +2,5 @@
 ## https://geekflare.com/lodash-functions-for-javascript-developers/
 ## https://jsonworld.com/blog/most-common-lodash-functions-a-developer-should-use
 ## https://externlabs.com/blogs/10-lodash-functions-everyone-should-know/
+## https://www.geeksforgeeks.org/lodash-_-pull-method/?ref=rp
+## 

@@ -14,4 +14,4 @@
 ## https://www.searchenginejournal.com/on-page-seo/header-tags/
 ## https://blog.hubspot.com/marketing/blog-search-engine-optimization
 ## https://gtvseo.com/cach-viet-bai-chuan-seo/
-## 
+## https://carly.com.vn/blog/cach-viet-bai-chuan-seo/

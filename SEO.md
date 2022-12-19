@@ -9,3 +9,6 @@
 ## https://www.simplilearn.com/tutorials/seo-tutorial#start_learning_with_seo_tutorial_now
 ## https://www.simplilearn.com/tutorials/seo-tutorial
 ## https://ahrefs.com/blog/seo-tutorial/
+## seo practical tutorial
+## https://www.matthewwoodward.co.uk/seo/best-seo-tutorials/
+## https://www.searchenginejournal.com/on-page-seo/header-tags/

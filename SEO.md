@@ -13,3 +13,5 @@
 ## https://www.matthewwoodward.co.uk/seo/best-seo-tutorials/
 ## https://www.searchenginejournal.com/on-page-seo/header-tags/
 ## https://blog.hubspot.com/marketing/blog-search-engine-optimization
+## https://gtvseo.com/cach-viet-bai-chuan-seo/
+## 

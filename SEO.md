@@ -16,3 +16,4 @@
 ## https://gtvseo.com/cach-viet-bai-chuan-seo/
 ## https://carly.com.vn/blog/cach-viet-bai-chuan-seo/
 ## https://seongon.com/blog/seo/viet-bai-chuan-seo.html
+## https://phamxuanphu.com/5-format-cho-bo-cuc-bai-viet-chuan-seo/

@@ -15,3 +15,4 @@
 ## https://blog.hubspot.com/marketing/blog-search-engine-optimization
 ## https://gtvseo.com/cach-viet-bai-chuan-seo/
 ## https://carly.com.vn/blog/cach-viet-bai-chuan-seo/
+## https://seongon.com/blog/seo/viet-bai-chuan-seo.html

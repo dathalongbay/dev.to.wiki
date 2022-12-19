@@ -3,3 +3,4 @@
 ## https://res.edu.vn/cac-loi-sai-thuong-gap-trong-ielts-writing/
 ## https://res.edu.vn/ielts-la-gi-va-quyen-luc-nhu-the-nao/
 ## https://res.edu.vn/tong-hop-de-thi-ielts-writing-task-2-kem-bai-viet-mau/
+## https://vietseo.edu.vn/outline-la-gi-vac-cach-len-outline-cho-bai-viet-chuan-seo.html

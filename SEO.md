@@ -7,3 +7,4 @@
 ## https://mona.media/quy-trinh-len-outline-content-chuan-seo/
 ## https://www.outranking.io/how-to-create-powerful-outlines-for-seo-content/
 ## https://www.simplilearn.com/tutorials/seo-tutorial#start_learning_with_seo_tutorial_now
+## https://www.simplilearn.com/tutorials/seo-tutorial

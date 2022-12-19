@@ -6,3 +6,4 @@
 ## https://vietseo.edu.vn/outline-la-gi-vac-cach-len-outline-cho-bai-viet-chuan-seo.html
 ## https://mona.media/quy-trinh-len-outline-content-chuan-seo/
 ## https://www.outranking.io/how-to-create-powerful-outlines-for-seo-content/
+## https://www.simplilearn.com/tutorials/seo-tutorial#start_learning_with_seo_tutorial_now
